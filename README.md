@@ -2,8 +2,6 @@
 
 **Name:** Hossein Sabzforoush  
 
-به دلیل خوانایی پایین و قاطی شدن متن وقتی که فایل رو به فارسی نوشتم تصمیم گرفتم به زبان انگلیسی بنویسم تا خوانایی بهتری داشته باشد
-در نوشتن کد ها و فایل توضیحات همچنین در یافتن الگوریتم ها از هوش مصنوعی استفاده شده است
 ## 1. Introduction
 
 The goal of this project is to improve the quality of an image affected by poor lighting and low sharpness. Several image processing techniques were tested and compared.
